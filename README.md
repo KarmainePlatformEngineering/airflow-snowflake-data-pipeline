@@ -1,1 +1,1 @@
-# airflow-snowflake-data-pipeline
+# Airflow Snowflake Data Pipeline
